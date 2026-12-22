@@ -6,6 +6,25 @@ Jeg lager Ritmo fordi jeg hadde for mye å holde styr på. Jeg visste ikke hva j
 
 > **Status:** Appen er under utvikling og kjører i testmiljø med oppdiktede data. [Nett-CV-en min](https://ritmo.no/tharusan) er bygget i samme kodebase og er i produksjon. Koden er privat, så dette repoet viser hva Ritmo gjør, hvordan det er bygget og noen av testene.
 
+## Skjermbilder
+
+Bildene er tatt fra en lokal kjøring med oppdiktede demodata.
+
+| Plan | Mat |
+|---|---|
+| ![Plan: ukens avtaler, måltider og økter](screenshots/plan-desktop.png) | ![Mat: matlageret med varer som snart går ut](screenshots/mat-desktop.png) |
+| **Øvelsesbibliotek** | **Øvelsesguide** |
+| ![Øvelsesbiblioteket med søk og muskelkart](screenshots/ovelser-desktop.png) | ![Øvelsesguide for knebøy med 3D-modell](screenshots/guide-desktop.png) |
+
+På mobil:
+
+<p>
+  <img src="screenshots/plan-mobil.png" alt="Plan på mobil" width="190">
+  <img src="screenshots/mat-mobil.png" alt="Mat på mobil" width="190">
+  <img src="screenshots/ovelser-mobil.png" alt="Øvelsesbiblioteket på mobil" width="190">
+  <img src="screenshots/guide-mobil.png" alt="Øvelsesguide på mobil" width="190">
+</p>
+
 ## Slik henger det sammen
 
 | Del | Hva den gjør |

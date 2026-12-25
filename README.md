@@ -4,7 +4,7 @@
 
 Jeg lager Ritmo fordi jeg hadde for mye å holde styr på. Jeg visste ikke hva jeg hadde i skapene, mat tok for mye tid, og løping, tennis og styrke skulle få plass i samme uke.
 
-> **Status:** Appen er under utvikling og kjører i testmiljø med oppdiktede data. [Nett-CV-en min](https://ritmo.no/tharusan) er bygget i samme kodebase og er i produksjon. Koden er privat, så dette repoet viser hva Ritmo gjør, hvordan det er bygget og noen av testene.
+> **Status:** Appen er under utvikling og kjører i testmiljø med oppdiktede data. [Nett-CV-en min](https://tharusanjulian.no) er bygget i samme kodebase og er i produksjon. Koden er privat, så dette repoet viser hva Ritmo gjør, hvordan det er bygget og noen av testene.
 
 ## Skjermbilder
 
